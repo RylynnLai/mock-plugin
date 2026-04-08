@@ -1,0 +1,20 @@
+<idea-plugin>
+    <id>com.debugtools.mocktraffic</id>
+    <name>Mock Traffic</name>
+    <vendor email="dev@example.com">Debug Tools</vendor>
+    <description><![CDATA[
+        Android Studio prototype for traffic inspection and mock rule management.
+    ]]></description>
+
+    <depends>com.intellij.modules.platform</depends>
+    <depends>com.intellij.modules.java</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <toolWindow
+            id="Mock Traffic"
+            anchor="right"
+            factoryClass="com.debugtools.mocktraffic.ui.MockTrafficToolWindowFactory"
+            icon="/icons/mockTraffic.svg"/>
+        <postStartupActivity implementation="com.debugtools.mocktraffic.services.MockTrafficStartupActivity"/>
+    </extensions>
+</idea-plugin>
